@@ -1,0 +1,2 @@
+# Keep local portrait conversion helper out of the public Vercel deployment
+tools/
