@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITC-C506 ePortfolio — Schoolwork</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Shared Top Navigation Bar
+       schoolwork.js automatically highlights whichever term matches ?term=... -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span>
+          <span class="accent"></span>
+          <span class="accent"></span>
+          <span></span>
+        </span>
+        <span>ITC-C506</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" data-term="home">Home</a>
+        <a href="prelim.html" data-term="prelim">Prelim Term</a>
+        <a href="midterm.html" data-term="midterm">Midterm</a>
+        <a href="finals.html" data-term="finals">Final Term</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Header filled dynamically by schoolwork.js based on ?term=...&category=... -->
+    <section class="page-banner">
+      <div class="container">
+        <a id="back-link" class="breadcrumb" href="index.html">&larr; Back to Home</a>
+        <p id="work-eyebrow" class="eyebrow">ITC-C506 · Schoolwork</p>
+        <h1 id="work-title" class="pixel-title">Schoolwork</h1>
+        <p id="work-description">Loading schoolwork records...</p>
+      </div>
+    </section>
+
+    <!-- Schoolwork items (or clean empty state) rendered here by schoolwork.js -->
+    <section class="cards-section" aria-live="polite">
+      <div id="work-container" class="container reading-lane"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Lorem Ipsum · ITC-C506 ePortfolio (2026)</span>
+      <span>Built with HTML, CSS &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+  <!-- Plain <script> tags (not type="module") so this works even when double-clicked offline -->
+  <script src="data.js"></script>
+  <script src="schoolwork.js"></script>
+</body>
+</html>

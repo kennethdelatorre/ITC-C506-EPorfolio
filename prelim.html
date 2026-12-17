@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITC-C506 ePortfolio — Prelim Term</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Shared Top Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span>
+          <span class="accent"></span>
+          <span class="accent"></span>
+          <span></span>
+        </span>
+        <span>ITC-C506</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="prelim.html" class="active" aria-current="page">Prelim Term</a>
+        <a href="midterm.html">Midterm</a>
+        <a href="finals.html">Final Term</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Term Page Header -->
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Period Container · ITC-C506</p>
+        <h1 class="pixel-title">Prelim <span class="yellow-mark">Term</span></h1>
+        <p>
+          Academic artifacts and coursework records for the Preliminary period.
+          Select any category below to view its dedicated schoolwork page.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4 Clickable Schoolwork Cards
+         Each card is a real <a> link passing URL query parameters (?term=...&category=...)
+         to schoolwork.html, so Tab navigation and "Open in new tab" work natively. -->
+    <section class="cards-section" aria-label="Prelim Term schoolwork categories">
+      <div class="container cards-grid">
+        <a class="work-card" href="schoolwork.html?term=prelim&category=assignments">
+          <div>
+            <span class="work-card-tag">Prelim Term</span>
+            <h2>Assignments</h2>
+            <p>Written exercises, problem sets, and take-home coursework submitted during Prelim.</p>
+          </div>
+          <span class="work-card-cta">Open Assignments &rarr;</span>
+        </a>
+
+        <a class="work-card" href="schoolwork.html?term=prelim&category=performance-tasks">
+          <div>
+            <span class="work-card-tag">Prelim Term</span>
+            <h2>Performance Tasks</h2>
+            <p>Hands-on labs, mini-projects, and applied predictive analytics deliverables.</p>
+          </div>
+          <span class="work-card-cta">Open Performance Tasks &rarr;</span>
+        </a>
+
+        <a class="work-card" href="schoolwork.html?term=prelim&category=quizzes">
+          <div>
+            <span class="work-card-tag">Prelim Term</span>
+            <h2>Quizzes</h2>
+            <p>Short assessments, concept checks, and weekly knowledge evaluations.</p>
+          </div>
+          <span class="work-card-cta">Open Quizzes &rarr;</span>
+        </a>
+
+        <a class="work-card" href="schoolwork.html?term=prelim&category=exam">
+          <div>
+            <span class="work-card-tag">Prelim Term</span>
+            <h2>Exam</h2>
+            <p>Preliminary examination outputs, reviews, and period reflection records.</p>
+          </div>
+          <span class="work-card-cta">Open Exam &rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Lorem Ipsum · ITC-C506 ePortfolio (2026)</span>
+      <span>Built with HTML, CSS &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+</body>
+</html>
